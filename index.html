@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARAMUNT INTEGRATED TECHNOLOGIES | Engineering & Technology Solutions</title>
+    <meta name="description" content="PARAMUNT INTEGRATED TECHNOLOGIES provides electrical installation, electronics repair, solar & inverter, data cabling, CCTV security, smart-home automation, and technology solutions. Based in Awka, Anambra State, Nigeria. Available in 26+ states. Get a free consultation.">
+    <meta name="keywords" content="electrical installation Awka, solar inverter Anambra, CCTV security Nigeria, smart home automation, data cabling, electronics repair, PARAMUNT Integrated Technologies">
+    <meta name="author" content="PARAMUNT INTEGRATED TECHNOLOGIES">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0F52BA; --primary-dark: #0A3D8F; --secondary: #0B1F3A;
+            --accent: #D4AF37; --accent-light: #F0D675; --white: #FFFFFF;
+            --off-white: #F8FAFC; --gray-100: #F1F5F9; --gray-200: #E2E8F0;
+            --gray-300: #CBD5E1; --gray-400: #94A3B8; --gray-500: #64748B;
+            --gray-600: #475569; --gray-700: #334155; --text: #1E293B;
+            --text-light: #64748B; --success: #10B981; --danger: #EF4444;
+            --radius: 8px; --radius-lg: 16px; --radius-xl: 24px;
+            --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+            --shadow-lg: 0 10px 30px rgba(0,0,0,0.12);
+            --shadow-xl: 0 20px 50px rgba(0,0,0,0.15);
+            --transition: all 0.3s ease;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); line-height: 1.7; overflow-x: hidden; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .text-center { text-align: center; }
+        .mt-20 { margin-top: 20px; } .mt-40 { margin-top: 40px; } .mb-20 { margin-bottom: 20px; }
+        .section { padding: 80px 0; } .bg-light { background: var(--off-white); }
+
+        .topbar { background: var(--secondary); color: white; padding: 8px 0; font-size: 0.85rem; }
+        .topbar .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+        .topbar-left span { margin-right: 20px; }
+        .topbar-right a { color: var(--gray-300); text-decoration: none; margin-left: 15px; transition: var(--transition); font-size: 0.8rem; }
+        .topbar-right a:hover { color: var(--accent); } .topbar-right a:first-child { color: var(--accent); }
+
+        .header { position: sticky; top: 0; z-index: 1000; background: white; box-shadow: var(--shadow-sm); }
+        .header .container { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; }
+        .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; font-size: 1.4rem; color: var(--secondary); }
+        .logo-icon { width: 45px; height: 45px; background: linear-gradient(135deg, var(--accent), var(--accent-light)); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: var(--secondary); font-weight: 900; font-size: 1.3rem; }
+        .logo-text .main { font-weight: 800; } .logo-text .sub { display: block; font-size: 0.65rem; font-weight: 600; color: var(--primary); letter-spacing: 0.06em; text-transform: uppercase; }
+        .nav-links { list-style: none; display: flex; gap: 4px; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--gray-700); font-weight: 500; font-size: 0.9rem; padding: 8px 16px; border-radius: 30px; cursor: pointer; transition: var(--transition); }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); background: rgba(15,82,186,0.06); }
+        .nav-actions { display: flex; gap: 10px; align-items: center; }
+        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 22px; border-radius: 30px; font-weight: 600; font-size: 0.9rem; text-decoration: none; cursor: pointer; border: none; transition: var(--transition); }
+        .btn-primary { background: var(--primary); color: white; box-shadow: 0 4px 12px rgba(15,82,186,0.25); }
+        .btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); }
+        .btn-accent { background: var(--accent); color: var(--secondary); box-shadow: 0 4px 12px rgba(212,175,55,0.25); }
+        .btn-accent:hover { background: var(--accent-light); transform: translateY(-2px); }
+        .btn-outline { background: transparent; border: 2px solid var(--gray-300); color: var(--gray-700); }
+        .btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+        .btn-sm { padding: 6px 14px; font-size: 0.8rem; }
+
+        .hero { position: relative; min-height: 90vh; background: linear-gradient(rgba(11,31,58,0.85), rgba(11,31,58,0.85)); display: flex; align-items: center; color: white; text-align: left; background-size: cover; background-position: center; }
+        .hero .container { position: relative; z-index: 1; max-width: 800px; }
+        .hero h1 { font-size: 3.5rem; line-height: 1.15; margin-bottom: 20px; }
+        .hero h1 .highlight { color: var(--accent); }
+        .hero p { font-size: 1.2rem; color: var(--gray-300); margin-bottom: 30px; max-width: 600px; }
+        .hero-buttons { display: flex; gap: 15px; flex-wrap: wrap; }
+        .hero-stats { display: flex; gap: 40px; margin-top: 40px; flex-wrap: wrap; }
+        .hero-stat h3 { font-size: 2rem; color: var(--accent); } .hero-stat p { font-size: 0.9rem; color: var(--gray-400); margin: 0; }
+
+        .section-header { text-align: center; margin-bottom: 50px; }
+        .section-label { color: var(--primary); font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px; }
+        .section-header h2 { font-size: 2.5rem; margin-bottom: 15px; } .section-header p { color: var(--text-light); max-width: 600px; margin: 0 auto; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; }
+        .service-card { background: white; border-radius: var(--radius-xl); padding: 30px; border: 1px solid var(--gray-200); transition: var(--transition); position: relative; overflow: hidden; }
+        .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-xl); border-color: transparent; }
+        .service-icon { width: 55px; height: 55px; background: rgba(15,82,186,0.08); border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; margin-bottom: 20px; }
+        .service-card h3 { font-size: 1.2rem; margin-bottom: 10px; } .service-card p { color: var(--text-light); font-size: 0.95rem; }
+
+        .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; text-align: center; max-width: 900px; margin: 0 auto; }
+        .stat-item { background: white; padding: 30px 20px; border-radius: var(--radius-xl); box-shadow: var(--shadow-md); }
+        .stat-item h3 { font-size: 2.5rem; color: var(--primary); margin-bottom: 8px; } .stat-item p { color: var(--text-light); font-weight: 500; }
+
+        .image-placeholder { width: 100%; height: 100%; min-height: 250px; background: var(--gray-100); border: 2px dashed var(--gray-300); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; color: var(--gray-400); font-weight: 500; font-size: 1rem; }
+        .about-content { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .about-image { border-radius: var(--radius-xl); overflow: hidden; } .about-image .image-placeholder { min-height: 350px; }
+        .about-text h2 { margin-bottom: 20px; } .about-text p { color: var(--text-light); margin-bottom: 15px; }
+
+        .certificates-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 25px; }
+        .certificate-card { background: white; border: 1px solid var(--gray-200); border-radius: var(--radius-lg); padding: 15px; text-align: center; }
+        .certificate-image { margin-bottom: 10px; }
+        .certificate-card p { font-size: 0.9rem; color: var(--text); }
+
+        .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        .portfolio-card { background: white; border-radius: var(--radius-xl); overflow: hidden; border: 1px solid var(--gray-200); transition: var(--transition); }
+        .portfolio-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-xl); }
+        .portfolio-img { aspect-ratio: 16/10; overflow: hidden; } .portfolio-img .image-placeholder { height: 100%; min-height: auto; border-radius: 0; }
+        .portfolio-info { padding: 20px; } .portfolio-info h3 { font-size: 1.1rem; margin-bottom: 8px; } .portfolio-info p { color: var(--text-light); font-size: 0.9rem; }
+        .portfolio-tag { display: inline-block; background: rgba(15,82,186,0.08); color: var(--primary); padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; margin-top: 10px; }
+
+        .process-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+        .process-step { flex: 1 1 200px; text-align: center; padding: 30px 20px; background: white; border-radius: var(--radius-xl); border: 1px solid var(--gray-200); transition: var(--transition); }
+        .process-step:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+        .process-number { width: 40px; height: 40px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; margin: 0 auto 15px; }
+        .process-step h4 { font-size: 1rem; margin-bottom: 6px; } .process-step p { font-size: 0.85rem; color: var(--text-light); }
+
+        .faq-list { max-width: 800px; margin: 0 auto; }
+        .faq-item { background: white; border: 1px solid var(--gray-200); border-radius: var(--radius-lg); margin-bottom: 15px; overflow: hidden; }
+        .faq-question { padding: 18px 24px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+        .faq-question span { font-size: 1.5rem; transition: transform 0.3s; } .faq-item.active .faq-question span { transform: rotate(45deg); }
+        .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease, padding 0.35s ease; padding: 0 24px; color: var(--text-light); }
+        .faq-item.active .faq-answer { max-height: 200px; padding: 0 24px 20px; }
+
+        .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .testimonial-card { background: white; border-radius: var(--radius-xl); padding: 30px; border: 1px solid var(--gray-200); }
+        .testimonial-stars { color: var(--accent); margin-bottom: 12px; }
+        .testimonial-text { font-style: italic; color: var(--gray-600); margin-bottom: 20px; }
+        .testimonial-author { display: flex; align-items: center; gap: 12px; }
+        .author-avatar { width: 45px; height: 45px; border-radius: 50%; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; }
+        .author-name { font-weight: 600; }
+        .author-title { font-size: 0.8rem; color: var(--text-light); }
+
+        .contact-wrapper { display: grid; grid-template-columns: 1.2fr 1fr; gap: 50px; align-items: start; }
+        .contact-info { background: var(--secondary); padding: 40px; border-radius: var(--radius-xl); color: white; }
+        .contact-info h3 { color: var(--accent); margin-bottom: 20px; } .contact-info p { margin-bottom: 15px; }
+        .contact-info a { color: var(--accent); text-decoration: none; }
+        .social-links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 25px; }
+        .social-links a { color: white; text-decoration: none; background: rgba(255,255,255,0.1); padding: 8px 15px; border-radius: 20px; font-size: 0.8rem; }
+        .social-links a:hover { background: var(--accent); color: var(--secondary); }
+        .google-buttons { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+        .google-btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 30px; font-size: 0.85rem; font-weight: 600; text-decoration: none; transition: var(--transition); }
+        .google-btn-business { background: #4285F4; color: white; }
+        .google-btn-review { background: white; color: var(--secondary); border: 1px solid var(--gray-300); }
+        .google-btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+
+        .enquiry-form input, .enquiry-form textarea, .enquiry-form select { width: 100%; padding: 12px 18px; border: 1px solid #ddd; border-radius: 8px; font-family: inherit; margin-bottom: 15px; }
+        .enquiry-form label { font-weight: 600; display: block; margin-bottom: 5px; }
+        .enquiry-form input[type="file"] { padding: 8px; background: var(--gray-100); }
+
+        .footer { background: var(--secondary); color: var(--gray-300); padding: 60px 0 0; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 40px; }
+        .footer-col h4 { color: white; margin-bottom: 20px; } .footer-col ul { list-style: none; }
+        .footer-col ul li { margin-bottom: 10px; } .footer-col ul a { color: var(--gray-400); text-decoration: none; font-size: 0.88rem; cursor: pointer; }
+        .footer-col ul a:hover { color: var(--accent); }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding: 20px 0; text-align: center; font-size: 0.8rem; color: var(--gray-500); }
+
+        .cookie-banner {
+            position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+            background: white; border-radius: 12px; box-shadow: var(--shadow-xl);
+            padding: 20px 25px; display: flex; align-items: center; gap: 15px;
+            max-width: 600px; width: 90%; z-index: 5000; flex-wrap: wrap;
+            border: 1px solid var(--gray-200);
+        }
+        .cookie-banner p { flex: 1; font-size: 0.9rem; color: var(--text-light); }
+        .cookie-banner button { background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 30px; cursor: pointer; font-weight: 600; }
+        .cookie-banner button:hover { background: var(--primary-dark); }
+
+        .modal-overlay {
+            position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 4000;
+            display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: 0.3s;
+        }
+        .modal-overlay.active { opacity: 1; visibility: visible; }
+        .modal {
+            background: white; border-radius: var(--radius-xl); padding: 40px;
+            max-width: 600px; width: 90%; max-height: 80vh; overflow-y: auto;
+        }
+        .modal h2 { margin-bottom: 20px; }
+        .modal p { color: var(--text-light); margin-bottom: 15px; }
+        .modal-close { position: absolute; top: 15px; right: 15px; background: none; border: none; font-size: 1.5rem; cursor: pointer; }
+
+        @media (max-width: 1024px) {
+            .hero h1 { font-size: 2.5rem; } .about-content { grid-template-columns: 1fr; }
+            .contact-wrapper { grid-template-columns: 1fr; } .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            .nav-links { display: none; } .hero { text-align: center; }
+            .hero .container { max-width: 100%; } .hero-buttons { justify-content: center; }
+            .hero-stats { justify-content: center; } .stats-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .cookie-banner { flex-direction: column; align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+        <div class="container">
+            <div class="topbar-left">
+                <span>📞 +234 814 707 1769</span>
+                <span>✉️ paramuntintegratedtechnologies@outlook.com</span>
+            </div>
+            <div class="topbar-right">
+                <a href="https://g.page/r/Ca3lRTeaMVwcEAI/review" target="_blank">⭐ Review Us</a>
+                <a href="https://wa.me/2348147071769" target="_blank">💬 WhatsApp</a>
+                <a href="https://www.linkedin.com/in/uzoegbo-franklin-84a4bb2a1" target="_blank">LinkedIn</a>
+                <a href="https://www.facebook.com/share/19CiLCrhMg/" target="_blank">Facebook</a>
+                <a href="https://www.instagram.com/00paramunt?igsh=c3FxemU1M25zcWox" target="_blank">Instagram</a>
+                <a href="https://x.com/Mountsynctechhu" target="_blank">X</a>
+                <a href="https://linktr.ee/PARAMUNT" target="_blank">LinkTree</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <div class="logo-icon">P</div>
+                <div class="logo-text"><span class="main">PARAMUNT</span><span class="sub">Integrated Technologies</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#" onclick="scrollToSection('home')" class="active">Home</a></li>
+                <li><a href="#" onclick="scrollToSection('services')">Services</a></li>
+                <li><a href="#" onclick="scrollToSection('about')">About</a></li>
+                <li><a href="#" onclick="scrollToSection('process')">Process</a></li>
+                <li><a href="#" onclick="scrollToSection('portfolio')">Projects</a></li>
+                <li><a href="#" onclick="scrollToSection('testimonials')">Testimonials</a></li>
+                <li><a href="#" onclick="scrollToSection('faq')">FAQ</a></li>
+                <li><a href="#" onclick="scrollToSection('contact')">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary btn-sm" onclick="scrollToSection('contact')">Get a Quote</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Powering Possibilities.<br><span class="highlight">Through Integrated Technology.</span></h1>
+            <p>PARAMUNT INTEGRATED TECHNOLOGIES delivers world-class engineering and technology solutions — electrical, solar, CCTV, smart automation, and more.</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn btn-accent btn-lg" onclick="scrollToSection('services')">Explore Services</a>
+                <a href="#" class="btn btn-outline btn-lg" style="color:white;border-color:white" onclick="scrollToSection('contact')">Free Consultation</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat"><h3>200+</h3><p>Projects Completed</p></div>
+                <div class="hero-stat"><h3>60+</h3><p>Happy Clients</p></div>
+                <div class="hero-stat"><h3>9+</h3><p>Years Experience</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What We Do</span>
+                <h2>Integrated Engineering & Technology Solutions</h2>
+                <p>We deliver comprehensive, reliable solutions tailored to your specific needs.</p>
+            </div>
+            <div class="services-grid" id="servicesGrid"></div>
+        </div>
+    </section>
+
+    <section class="section bg-light" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder"><span>Add your company photo here</span></div>
+                </div>
+                <div class="about-text">
+                    <span class="section-label">About Us</span>
+                    <h2>Your Trusted Engineering Partner</h2>
+                    <p>PARAMUNT INTEGRATED TECHNOLOGIES provides professional electrical and integrated technology solutions for homes, businesses, and organizations.</p>
+                    <p>Our expertise covers electrical design and installation, solar and inverter systems, networking, CCTV and security systems, electronics, and smart technology solutions.</p>
+                    <p>We combine technical expertise, quality workmanship, and innovative technology to deliver safe, reliable, and practical solutions tailored to every client's needs.</p>
+                    <p>Our goal is simple: <strong>Power. Connect. Protect. Innovate.</strong></p>
+                    <div class="certificates-grid">
+                        <div class="certificate-card">
+                            <div class="certificate-image">
+                                <div class="image-placeholder" style="min-height:180px;"><span>Upload certificate</span></div>
+                            </div>
+                            <p><strong>Certified Technologist</strong></p>
+                        </div>
+                        <div class="certificate-card">
+                            <div class="certificate-image">
+                                <div class="image-placeholder" style="min-height:180px;"><span>Upload certificate</span></div>
+                            </div>
+                            <p><strong>B.Sc. (Ed) Technical Education/Electrical & Electronics</strong></p>
+                        </div>
+                        <div class="certificate-card">
+                            <div class="certificate-image">
+                                <div class="image-placeholder" style="min-height:180px;"><span>Upload certificate</span></div>
+                            </div>
+                            <p><strong>Member, Technologist Association of Nigeria</strong></p>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-primary mt-20" onclick="scrollToSection('contact')">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item"><h3>200+</h3><p>Projects Completed</p></div>
+                <div class="stat-item"><h3>60+</h3><p>Happy Clients</p></div>
+                <div class="stat-item"><h3>9+</h3><p>Years Experience</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">How We Work</span>
+                <h2>Our Simple Process</h2>
+            </div>
+            <div class="process-list">
+                <div class="process-step"><div class="process-number">1</div><h4>Consultation</h4><p>We discuss your needs and assess the project.</p></div>
+                <div class="process-step"><div class="process-number">2</div><h4>Design & Planning</h4><p>We create a detailed plan and proposal.</p></div>
+                <div class="process-step"><div class="process-number">3</div><h4>Implementation</h4><p>Our team executes with precision and care.</p></div>
+                <div class="process-step"><div class="process-number">4</div><h4>Testing & Handover</h4><p>We test thoroughly and train you on the system.</p></div>
+                <div class="process-step"><div class="process-number">5</div><h4>Support & Maintenance</h4><p>Ongoing support to keep everything running.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Work</span>
+                <h2>Featured Projects</h2>
+                <p>Explore some of our recent successful installations and solutions.</p>
+            </div>
+            <div class="portfolio-grid" id="portfolioGrid"></div>
+        </div>
+    </section>
+
+    <section class="section bg-light" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Testimonials</span>
+                <h2>What Our Clients Say</h2>
+                <p>Hear from our satisfied customers.</p>
+            </div>
+            <div class="testimonials-grid" id="testimonialsGrid"></div>
+
+            <!-- Review Form -->
+            <div style="max-width:600px;margin:40px auto;text-align:left;">
+                <h3>Leave a Review</h3>
+                <form id="reviewForm">
+                    <div style="margin-bottom:15px;">
+                        <label>Your Name *</label>
+                        <input type="text" name="name" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:8px;">
+                    </div>
+                    <div style="margin-bottom:15px;">
+                        <label>Rating</label>
+                        <select name="rating" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:8px;">
+                            <option value="5">5 Stars</option>
+                            <option value="4">4 Stars</option>
+                            <option value="3">3 Stars</option>
+                            <option value="2">2 Stars</option>
+                            <option value="1">1 Star</option>
+                        </select>
+                    </div>
+                    <div style="margin-bottom:15px;">
+                        <label>Review Title (optional)</label>
+                        <input type="text" name="title" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:8px;">
+                    </div>
+                    <div style="margin-bottom:15px;">
+                        <label>Your Review *</label>
+                        <textarea name="review_text" required rows="4" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:8px;"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit Review</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">FAQ</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list" id="faqList"></div>
+        </div>
+    </section>
+
+    <section class="section bg-light" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Contact</span>
+                <h2>Send an Enquiry</h2>
+                <p>Tell us about your project and we'll get back to you.</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="enquiry-form">
+                    <form id="contactForm" action="/api/contact" method="POST" enctype="multipart/form-data">
+                        <label for="website">Website</label>
+                        <input type="text" id="website" name="website" placeholder="Your website (optional)">
+
+                        <label for="fullname">Full Name *</label>
+                        <input type="text" id="fullname" name="full_name" required>
+
+                        <label for="telephone">Telephone *</label>
+                        <input type="tel" id="telephone" name="telephone" required>
+
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="address">Address</label>
+                        <input type="text" id="address" name="address" placeholder="Your address">
+
+                        <label for="contact_method">Preferred Contact Method</label>
+                        <select id="contact_method" name="contact_method">
+                            <option value="Phone">Phone</option>
+                            <option value="WhatsApp">WhatsApp</option>
+                            <option value="Mail">Mail</option>
+                        </select>
+
+                        <label for="brief">Brief Description</label>
+                        <textarea id="brief" name="brief_description" rows="3" placeholder="Brief description of your enquiry"></textarea>
+
+                        <label for="details">Tell us what is wrong or what you would like installed. *</label>
+                        <textarea id="details" name="details" rows="4" required placeholder="Describe the issue or installation needed"></textarea>
+
+                        <label for="photo">Photo or Video (optional)</label>
+                        <input type="file" id="photo" name="photo" accept="image/*,video/*">
+
+                        <button type="submit" class="btn btn-primary btn-lg mt-20">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><strong>📍 Address</strong><br>Awka, Anambra State, Nigeria</p>
+                    <p><strong>📞 Phone / WhatsApp</strong><br><a href="https://wa.me/2348147071769" target="_blank">+234 814 707 1769</a></p>
+                    <p><strong>✉️ Email</strong><br>paramuntintegratedtechnologies@outlook.com<br>paramuntintegratedtechnologies@gmail.com</p>
+                    <p><strong>🕐 Working Hours</strong><br>Mon-Fri: 8AM-6PM<br>Sat: 10AM-2PM</p>
+                    <p><strong>🌍 Service Area</strong><br>Available in over 26 states in Nigeria</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/uzoegbo-franklin-84a4bb2a1" target="_blank">LinkedIn</a>
+                        <a href="https://www.facebook.com/share/19CiLCrhMg/" target="_blank">Facebook</a>
+                        <a href="https://www.instagram.com/00paramunt?igsh=c3FxemU1M25zcWox" target="_blank">Instagram</a>
+                        <a href="https://x.com/Mountsynctechhu" target="_blank">X</a>
+                        <a href="https://youtube.com/@paramunt?si=xRycgrPO_grcQfcm" target="_blank">YouTube</a>
+                        <a href="https://www.tiktok.com/@altivera_technologies?_r=1&_t=ZT-98aQbLuFryA" target="_blank">TikTok</a>
+                        <a href="https://linktr.ee/PARAMUNT" target="_blank">LinkTree</a>
+                    </div>
+                    <div class="google-buttons">
+                        <a href="https://share.google/B5WFCz4l24oyRkgos" target="_blank" class="google-btn google-btn-business">🌐 Google Business</a>
+                        <a href="https://g.page/r/Ca3lRTeaMVwcEAI/review" target="_blank" class="google-btn google-btn-review">⭐ Leave a Google Review</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom:20px">
+                        <div class="logo-icon">P</div>
+                        <div class="logo-text"><span class="main" style="color:white">PARAMUNT</span><span class="sub" style="color:var(--accent)">Integrated Technologies</span></div>
+                    </div>
+                    <p>We deliver integrated engineering and technology solutions that power possibilities for homes and businesses.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a onclick="scrollToSection('services')">Services</a></li>
+                        <li><a onclick="scrollToSection('about')">About</a></li>
+                        <li><a onclick="scrollToSection('portfolio')">Projects</a></li>
+                        <li><a onclick="scrollToSection('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a onclick="scrollToSection('services')">Electrical</a></li>
+                        <li><a onclick="scrollToSection('services')">Solar & Inverter</a></li>
+                        <li><a onclick="scrollToSection('services')">CCTV & Security</a></li>
+                        <li><a onclick="scrollToSection('services')">Smart Automation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📍 Awka, Anambra State, Nigeria</li>
+                        <li>📞 +234 814 707 1769</li>
+                        <li>✉️ paramuntintegratedtechnologies@outlook.com</li>
+                        <li>✉️ paramuntintegratedtechnologies@gmail.com</li>
+                    </ul>
+                    <p style="margin-top:15px;">
+                        <a href="#" onclick="openModal('privacy-modal')" style="color:var(--accent); text-decoration:none;">Privacy Policy</a> | 
+                        <a href="#" onclick="openModal('terms-modal')" style="color:var(--accent); text-decoration:none;">Terms of Service</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2024 PARAMUNT INTEGRATED TECHNOLOGIES. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <div class="cookie-banner" id="cookieBanner">
+        <p>We use cookies to improve your experience. By continuing to visit this site, you agree to our use of cookies.</p>
+        <button onclick="acceptCookies()">Accept</button>
+    </div>
+
+    <div class="modal-overlay" id="privacy-modal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('privacy-modal')">✕</button>
+            <h2>Privacy Policy</h2>
+            <p>Your privacy is important to us. PARAMUNT INTEGRATED TECHNOLOGIES collects personal information (name, email, phone, address) solely to respond to your enquiries and provide our services.</p>
+            <p>We do not sell, rent, or share your personal information with third parties unless required by law.</p>
+            <p>You may request access to, correction of, or deletion of your personal data at any time by contacting us at paramuntintegratedtechnologies@outlook.com.</p>
+            <p>By using this website and submitting forms, you consent to this privacy policy.</p>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="terms-modal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('terms-modal')">✕</button>
+            <h2>Terms of Service</h2>
+            <p>By accessing this website, you agree to these terms and conditions.</p>
+            <p>All content provided on this site is for general informational purposes only and does not constitute a binding contract until a separate written agreement is signed.</p>
+            <p>Quotes and estimates provided are valid for 30 days unless otherwise stated.</p>
+            <p>PARAMUNT INTEGRATED TECHNOLOGIES reserves the right to modify these terms at any time. Continued use of the site constitutes acceptance of updated terms.</p>
+        </div>
+    </div>
+
+    <script>
+        // Data
+        const services = [
+            { icon: '⚡', title: 'Electrical Installation, Wiring & Maintenance', desc: 'Professional electrical installation, wiring, and ongoing maintenance for homes and businesses.' },
+            { icon: '🔧', title: 'Electronics Repair', desc: 'Expert repair services for electronic devices, boards, and components.' },
+            { icon: '☀️', title: 'Solar & Inverter Systems', desc: 'Complete solar power solutions and inverter installation for reliable energy.' },
+            { icon: '🌐', title: 'Data Cabling & Networking', desc: 'Structured data cabling, network setup, and connectivity solutions.' },
+            { icon: '📹', title: 'CCTV & Security Systems', desc: 'Advanced CCTV, access control, and security system installation.' },
+            { icon: '🏠', title: 'Smart-Home Automation', desc: 'Intelligent home automation for lighting, security, and energy management.' },
+            { icon: '🖥️', title: 'Technology & Technical Solutions', desc: 'Custom software, websites, AI, and business technology solutions.' }
+        ];
+
+        const portfolio = [
+            { title: 'Project 1', cat: 'Solar', desc: 'Description of your project.' },
+            { title: 'Project 2', cat: 'CCTV', desc: 'Description of your project.' },
+            { title: 'Project 3', cat: 'Smart-Home', desc: 'Description of your project.' },
+            { title: 'Project 4', cat: 'Networking', desc: 'Description of your project.' }
+        ];
+
+        const faqs = [
+            { q: 'What areas do you serve?', a: 'We serve clients across Nigeria, especially in over 26 states.' },
+            { q: 'How long does installation take?', a: 'Typical installations take 2-5 days depending on scope.' },
+            { q: 'Do you offer maintenance?', a: 'Yes, we provide ongoing maintenance and support packages.' }
+        ];
+
+        function scrollToSection(id) { document.getElementById(id).scrollIntoView({ behavior: 'smooth' }); }
+
+        function renderSections() {
+            document.getElementById('servicesGrid').innerHTML = services.map(s => `
+                <div class="service-card"><div class="service-icon">${s.icon}</div><h3>${s.title}</h3><p>${s.desc}</p></div>
+            `).join('');
+
+            document.getElementById('portfolioGrid').innerHTML = portfolio.map(p => `
+                <div class="portfolio-card">
+                    <div class="portfolio-img"><div class="image-placeholder"><span>Add your project photo</span></div></div>
+                    <div class="portfolio-info"><h3>${p.title}</h3><p>${p.desc}</p><span class="portfolio-tag">${p.cat}</span></div>
+                </div>
+            `).join('');
+
+            document.getElementById('faqList').innerHTML = faqs.map(f => `
+                <div class="faq-item" onclick="this.classList.toggle('active')">
+                    <div class="faq-question">${f.q}<span>+</span></div>
+                    <div class="faq-answer">${f.a}</div>
+                </div>
+            `).join('');
+
+            loadApprovedReviews();
+        }
+
+        async function loadApprovedReviews() {
+            try {
+                const res = await fetch('/api/reviews/approved');
+                const reviews = await res.json();
+                if (reviews.length > 0) {
+                    document.getElementById('testimonialsGrid').innerHTML = reviews.map(r => `
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</div>
+                            <p class="testimonial-text">"${r.review_text}"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">${r.name.charAt(0)}</div>
+                                <div class="author-info">
+                                    <div class="author-name">${r.name}</div>
+                                    <div class="author-title">${r.title || ''}</div>
+                                </div>
+                            </div>
+                        </div>
+                    `).join('');
+                } else {
+                    document.getElementById('testimonialsGrid').innerHTML = [
+                        { name: 'Client Name', title: 'Company', text: 'Your testimonial text will go here. Ask clients for a short review.', rating: 5 },
+                        { name: 'Client Name', title: 'Company', text: 'Another happy client review will be displayed here.', rating: 5 },
+                        { name: 'Client Name', title: 'Company', text: 'And another one for social proof.', rating: 5 }
+                    ].map(t => `
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">${'★'.repeat(t.rating)}${'☆'.repeat(5 - t.rating)}</div>
+                            <p class="testimonial-text">"${t.text}"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">${t.name.charAt(0)}</div>
+                                <div class="author-info">
+                                    <div class="author-name">${t.name}</div>
+                                    <div class="author-title">${t.title}</div>
+                                </div>
+                            </div>
+                        </div>
+                    `).join('');
+                }
+            } catch (err) {
+                document.getElementById('testimonialsGrid').innerHTML = [
+                    { name: 'Client Name', title: 'Company', text: 'Your testimonial text will go here. Ask clients for a short review.', rating: 5 },
+                    { name: 'Client Name', title: 'Company', text: 'Another happy client review will be displayed here.', rating: 5 },
+                    { name: 'Client Name', title: 'Company', text: 'And another one for social proof.', rating: 5 }
+                ].map(t => `
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">${'★'.repeat(t.rating)}${'☆'.repeat(5 - t.rating)}</div>
+                        <p class="testimonial-text">"${t.text}"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">${t.name.charAt(0)}</div>
+                            <div class="author-info">
+                                <div class="author-name">${t.name}</div>
+                                <div class="author-title">${t.title}</div>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        renderSections();
+
+        // Contact form
+        document.getElementById('contactForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+
+            try {
+                const response = await fetch('/api/contact', {
+                    method: 'POST',
+                    body: formData
+                });
+                const result = await response.json();
+                if (result.success) {
+                    alert('Enquiry sent successfully!');
+                    this.reset();
+                } else {
+                    alert('Error: ' + (result.error || 'Something went wrong'));
+                }
+            } catch (err) {
+                alert('Network error. Please try again.');
+            }
+        });
+
+        // Review form
+        document.getElementById('reviewForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            const formObject = {};
+            formData.forEach((value, key) => { formObject[key] = value; });
+
+            try {
+                const response = await fetch('/api/reviews', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formObject)
+                });
+                const result = await response.json();
+                if (result.success) {
+                    alert('Review submitted successfully! It will appear after approval.');
+                    this.reset();
+                } else {
+                    alert('Error: ' + (result.error || 'Something went wrong'));
+                }
+            } catch (err) {
+                alert('Network error. Please try again.');
+            }
+        });
+
+        // Cookie functions
+        function acceptCookies() {
+            document.getElementById('cookieBanner').style.display = 'none';
+            localStorage.setItem('cookiesAccepted', 'true');
+        }
+        if (localStorage.getItem('cookiesAccepted') === 'true') {
+            document.getElementById('cookieBanner').style.display = 'none';
+        }
+
+        // Modal functions
+        function openModal(id) {
+            document.getElementById(id).classList.add('active');
+        }
+        function closeModal(id) {
+            document.getElementById(id).classList.remove('active');
+        }
+        window.addEventListener('click', function(e) {
+            if (e.target.classList.contains('modal-overlay')) {
+                e.target.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
